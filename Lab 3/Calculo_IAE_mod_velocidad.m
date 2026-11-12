@@ -2,7 +2,10 @@ function [IAE_x_1e4] = Calculo_IAE_mod_velocidad(Ref_Vel,Vel)
 
 aux1=find((Ref_Vel(:,1)>6)&(Ref_Vel(:,2)<0.13));
 x1=aux1(1);
+Ref_Vel
+
 aux2=find((Ref_Vel(:,1)>13)&(Ref_Vel(:,2)>0.13));
+aux2
 x2=aux2(1);
 
 t1=Ref_Vel(x1,1)
