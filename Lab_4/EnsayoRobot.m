@@ -5,16 +5,16 @@ clc
 % Señal de referencia velocidad
 upper_value = 0.1;
 lower_value = 0.1;
-period = 10.0;      % en tiempo
-phase_delay = 5.0;  % en tiempo
-duty_cycle = 50.0;  % en % del periodo
+period = 10.0;
+phase_delay = 5.0;
+duty_cycle = 50.0;
 
 % Señal de referencia distancia a pared
 upper_value_dn = 0.22;
 lower_value_dn = 0.2;
-period_dn = 60.0;      % en tiempo
-phase_delay_dn = 10.0;  % en tiempo
-duty_cycle_dn = 50.0;  % en % del periodo
+period_dn = 60.0;
+phase_delay_dn = 10.0;
+duty_cycle_dn = 50.0;
 
 % Configuración general del ensayo
 test_duration = 70.0;
@@ -44,27 +44,28 @@ publish_rate = 50.0;
 %Definir aquí los parámetros del control de velocidad. 
 %¡Muy importante poner los decimales en todos!
 
-K = 300;
-Ti = 0.1;
-Td = 0.0;   % Td=0.0 si no se usa acción diferencial
-b = 1.0;    % b=1.0 si no se usa ponderación de la referencia
+K = 110.0;
+Ti = 0.04;
+Td = 0.0;
+b = 1.0;
 N = 3.0;
-DS = 0.0;   % DS=1 diferencial a la salida / DS=0 diferencial al error
-K= K/30.3;  % Conversión de rad/s a m/s
+DS = 0.0;
+
+K = K/30.3;  % Conversión de rad/s a m/s
 
 %Definir aquí los parámetros del control de seguimiento de pared. 
 %¡Muy importante poner los decimales en todos!
 
 %Control interno
-Kinterno = 100.0;   % <0 si avance con ruedas delante
-Tiinterno = inf;    % Ti=inf si no se usa acción integral
-Tdinterno = 0.0;    % Td=0.0 si no se usa acción diferencial
-binterno = 1.0;     % b=1.0 si no se usa ponderación de la referencia
+Kinterno = 100.0;
+Tiinterno = inf;
+Tdinterno = 0.0;
+binterno = 1.0;
 Ninterno = 8.0;
-DSinterno = 1.0;    % DS=1 diferencial a la salida / DS=0 diferencial al error
+DSinterno = 1.0;
 
 % Control externo
-Kexterno = 20.0;    % avance con ruedas delante
+Kexterno = 15.0;    % avance con ruedas delante
 Tiexterno = inf;    %Ti=inf si no se usa acción integral
 Tdexterno = 0.0;    % Td=0.0 si no se usa acción diferencial
 bexterno = 1;     % b=1.0 si no se usa ponderación de la referencia
