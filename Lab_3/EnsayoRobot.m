@@ -42,8 +42,8 @@ publish_rate = 50.0;
 %Definir aquí los parámetros del control de velocidad. 
 %¡Muy importante poner los decimales en todos!
 
-K = 100.0;
-Ti = 0.03;
+K = 340;
+Ti = 0.1;
 Td = 0.0;   % Td=0.0 si no se usa acción diferencial
 b = 1.0;    % b=1.0 si no se usa ponderación de la referencia
 N = 3.0;
