@@ -168,35 +168,35 @@
 
 %% Figuras descargadas y sus pies originales
 % Ruta relativa a la raíz del repositorio.
-% Fotos Lab/WhatsApp Image 2026-11-25 at 16.27.57.jpeg
-% Fotos Lab/WhatsApp Image 2026-11-25 at 16.38.41.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 16.27.57.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 16.38.41.jpeg
 %   ti = 10
-% Fotos Lab/WhatsApp Image 2026-11-25 at 16.39.24.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 16.39.24.jpeg
 %   ti = 8
-% Fotos Lab/WhatsApp Image 2026-11-25 at 16.39.59.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 16.39.59.jpeg
 %   ti = 5
-% Fotos Lab/WhatsApp Image 2026-11-25 at 16.40.24.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 16.40.24.jpeg
 %   ti = 3
-% Fotos Lab/WhatsApp Image 2026-11-25 at 16.40.55.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 16.40.55.jpeg
 %   ti = 1
-% Fotos Lab/WhatsApp Image 2026-11-25 at 16.47.02.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 16.47.02.jpeg
 %   ti = 1, K_exterior = 12
-% Fotos Lab/WhatsApp Image 2026-11-25 at 16.47.58.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 16.47.58.jpeg
 %   ti = 3 k_exterior = 12
-% Fotos Lab/WhatsApp Image 2026-11-25 at 17.03.36.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 17.03.36.jpeg
 %   test real con los datos ti = 3, k_excterior = 12, b = 0.5
-% Fotos Lab/WhatsApp Image 2026-11-25 at 17.03.44.jpeg
-% Fotos Lab/WhatsApp Image 2026-11-25 at 17.10.11.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 17.03.44.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 17.10.11.jpeg
 %   ref_vo = 0.1
-% Fotos Lab/WhatsApp Image 2026-11-25 at 17.12.44.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 17.12.44.jpeg
 %   ref_vo = 0.13
-% Fotos Lab/WhatsApp Image 2026-11-25 at 17.13.44.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 17.13.44.jpeg
 %   ref_vo = 0.15
-% Fotos Lab/WhatsApp Image 2026-11-25 at 17.14.12.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 17.14.12.jpeg
 %   ref_vo = 0.14
-% Fotos Lab/WhatsApp Image 2026-11-25 at 17.22.31.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 17.22.31.jpeg
 %   velocidad 0.13 m/s
-% Fotos Lab/WhatsApp Image 2026-11-25 at 17.22.39.jpeg
-% Fotos Lab/WhatsApp Image 2026-11-25 at 17.26.02.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 17.22.39.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 17.26.02.jpeg
 %   velocidad 0.15
-% Fotos Lab/WhatsApp Image 2026-11-25 at 17.26.10.jpeg
+% fotos_laboratorio/WhatsApp Image 2026-11-25 at 17.26.10.jpeg
